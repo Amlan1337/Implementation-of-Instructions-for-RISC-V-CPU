@@ -9,7 +9,7 @@ In a Single Cycle RISC-V CPU, every instruction starts and ends inside one clock
 Different files are designed with the names of the components or systems they are implementing.
 
 # Instructions Implemented
-addi implementation for x0 
+ addi implementation for x0 
  addi implementation 
  slli implementation 
  slti implementation  
