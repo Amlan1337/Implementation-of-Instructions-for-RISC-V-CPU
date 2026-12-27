@@ -1,0 +1,77 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'Ext_DataAdr[1]'
+Slack : -22.113
+TNS   : -640.040
+
+Type  : Slow 1200mV 85C Model Setup 'clk'
+Slack : -20.485
+TNS   : -55000.358
+
+Type  : Slow 1200mV 85C Model Hold 'Ext_DataAdr[1]'
+Slack : -3.137
+TNS   : -59.121
+
+Type  : Slow 1200mV 85C Model Hold 'clk'
+Slack : 1.170
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk'
+Slack : -3.000
+TNS   : -3107.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'Ext_DataAdr[1]'
+Slack : -3.000
+TNS   : -3.000
+
+Type  : Slow 1200mV 0C Model Setup 'Ext_DataAdr[1]'
+Slack : -19.798
+TNS   : -574.631
+
+Type  : Slow 1200mV 0C Model Setup 'clk'
+Slack : -18.498
+TNS   : -49486.609
+
+Type  : Slow 1200mV 0C Model Hold 'Ext_DataAdr[1]'
+Slack : -2.749
+TNS   : -52.288
+
+Type  : Slow 1200mV 0C Model Hold 'clk'
+Slack : 1.099
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk'
+Slack : -3.000
+TNS   : -3107.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'Ext_DataAdr[1]'
+Slack : -3.000
+TNS   : -3.000
+
+Type  : Fast 1200mV 0C Model Setup 'Ext_DataAdr[1]'
+Slack : -12.911
+TNS   : -372.178
+
+Type  : Fast 1200mV 0C Model Setup 'clk'
+Slack : -11.790
+TNS   : -31417.256
+
+Type  : Fast 1200mV 0C Model Hold 'Ext_DataAdr[1]'
+Slack : -1.984
+TNS   : -37.345
+
+Type  : Fast 1200mV 0C Model Hold 'clk'
+Slack : 0.547
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk'
+Slack : -3.000
+TNS   : -3270.264
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'Ext_DataAdr[1]'
+Slack : -3.000
+TNS   : -3.343
+
+------------------------------------------------------------
