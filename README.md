@@ -9,3 +9,56 @@ In a Single Cycle RISC-V CPU, every instruction starts and ends inside one clock
 Different files are designed with the names of the components or systems they are implementing.
 
 # Instructions Implemented
+addi implementation for x0 
+ addi implementation 
+ slli implementation 
+ slti implementation  
+ sltiu implementation 
+ xori implementation 
+ srai implementation 
+ ori implementation 
+ andi implementation 
+ add implementation 
+ sub implementation 
+ sll implementation 
+ slt implementation 
+ xor implementation 
+ srl implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+ sra implementation 
+
+ # Simulation
+ Quartus Prime Lite 20.1 with ModelSim: open clock_pwm.qpf, compile, then choose Tools > Run Simulation Tool > RTL Simulation.
+
+Icarus Verilog: bash run_sim.sh
+
+# Limitations
+
+Not pipelined, less efficient in terms of time taken for each instruction.
+
+# Credits
+
+Team eYRC#2633 (Logic Quest theme, eYRC 2026-27): Tamanna Kumari, Priyanshu Singh, Pranjal Singh, Amlan Mishra.
+
+Boilerplate and testbenches are from the e-Yantra theme repository; file and module names were changed here.
